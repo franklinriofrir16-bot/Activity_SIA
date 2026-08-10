@@ -1,0 +1,28 @@
+{
+  "name": "riofrir.sia",
+  "version": "1.0.0",
+  "description": "Classroom Activities",
+  "keywords": [
+    "sia",
+    "activity",
+    "sy25-2026"
+  ],
+  "homepage": "https://github.com/franklinriofrir16-bot/Activity_SIA#readme",
+  "bugs": {
+    "url": "https://github.com/franklinriofrir16-bot/Activity_SIA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/franklinriofrir16-bot/Activity_SIA.git"
+  },
+  "license": "ISC",
+  "author": "Riofrir, Franklin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
